@@ -84,5 +84,8 @@
 			"version": "^24.21.0",
 			"onFail": "download"
 		}
+	},
+	"dependencies": {
+		"railway": "^3.26.0"
 	}
 }

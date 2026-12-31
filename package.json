@@ -81,11 +81,12 @@
 		},
 		"runtime": {
 			"name": "node",
-			"version": "^24.21.0",
+			"version": "^26.11.1",
 			"onFail": "download"
 		}
 	},
 	"dependencies": {
+		"cn": "^0.5.2",
 		"railway": "^3.26.0"
 	}
 }

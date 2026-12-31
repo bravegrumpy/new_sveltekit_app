@@ -11,7 +11,7 @@ export default defineRailway(() => {
     env: {
       TESTVAR: "HELLO",
       NODE_ENV: "production",
-      RAILPACK_NODE_VERSION: 26
+      RAILPACK_NODE_VERSION: "26"
     }
   });
 

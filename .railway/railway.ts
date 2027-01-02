@@ -1,4 +1,4 @@
-import { defineRailway, github, project, service } from "railway/iac";
+import { defineRailway, github, project, service, postgres } from "railway/iac";
 
 export default defineRailway(() => {
   const new_sveltekit_app = service("new_sveltekit_app", {
@@ -15,8 +15,10 @@ export default defineRailway(() => {
     }
   });
 
+  const db = postgres("postgres")
+
   return project("adventurous-education", {
     variables: { managed: true },
-    resources: [new_sveltekit_app],
+    resources: [new_sveltekit_app, db],
   });
 });

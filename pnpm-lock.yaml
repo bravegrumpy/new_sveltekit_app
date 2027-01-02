@@ -322,7 +322,7 @@ importers:
         specifier: ^12.3.0
         version: 12.4.1
       node:
-        specifier: runtime:^26.x
+        specifier: runtime:^26.15.1
         version: runtime:26.15.1
       playwright:
         specifier: ^1.65.1

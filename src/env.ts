@@ -13,5 +13,9 @@ export const variables = defineEnvVars({
     RAILPACK_NODE_VERSION: {
         public: true,
         schema: z.optional(z.any())
+    },
+    RAILWAY_PROJECT_NAME: {
+        public: true,
+        schema: z.optional(z.any())
     }
 })

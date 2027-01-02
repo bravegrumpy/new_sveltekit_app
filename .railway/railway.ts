@@ -15,7 +15,7 @@ export default defineRailway(() => {
     }
   });
 
-  const db = postgres("postgres")
+  const db = postgres("my_database")
 
   return project("adventurous-education", {
     variables: { managed: true },
